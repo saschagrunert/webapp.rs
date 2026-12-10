@@ -54,7 +54,7 @@ client are compiled from a single Rust crate.
 - [cargo-leptos](https://github.com/leptos-rs/cargo-leptos): `cargo install cargo-leptos`
 - [PostgreSQL](https://www.postgresql.org)
 - `wasm32-unknown-unknown` target: `rustup target add wasm32-unknown-unknown`
-- [wasm-bindgen-cli](https://rustwasm.github.io/wasm-bindgen/): `cargo install wasm-bindgen-cli`
+- [wasm-bindgen-cli](https://wasm-bindgen.github.io/wasm-bindgen/): `cargo install wasm-bindgen-cli`
 
 ## Getting Started
 
