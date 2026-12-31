@@ -64,7 +64,7 @@ jobs:
       - name: Generate code coverage
         run: cargo llvm-cov --features ssr --lcov --output-path lcov.info
       - name: Upload coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: lcov.info
           token: ${{ secrets.CODECOV_TOKEN }}
